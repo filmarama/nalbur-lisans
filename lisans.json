@@ -1,6 +1,6 @@
 {
   "lisanslar": [
-    { "makine": "", "ad": "Müşteri1", "bitis": "", "aktif": true }
+    { "makine": "9884-79B3-AFA5-2A1E", "ad": "Müşteri1", "bitis": "", "aktif": true }
   ],
-  "iptal": ["L1797231917"]
+  "iptal": []
 }
